@@ -1,0 +1,8 @@
+## Incoming message context (JSON)
+
+<<<CONTEXT_JSON>>>
+
+## Your task
+Decide the single best action, message_type, reason, confidence, and evidence_message_ids for THIS
+message, following the system instructions and the allowed value lists exactly. Return only the JSON
+object, no other text.

@@ -1,0 +1,410 @@
+2026-08-02 17:48:13 [INFO] __main__: Starting router run. Live log: C:\Users\KUSHAL\Desktop\submission\hackerrank-orchestrate-august26\code\logs\router_run_latest.log
+2026-08-02 17:48:13 [INFO] __main__: Loaded dataset tables. messages=110
+2026-08-02 17:48:13 [INFO] __main__: Precomputation complete. Beginning per-message routing.
+2026-08-02 17:48:13 [INFO] __main__: Message 1/110: processing msg_023
+2026-08-02 17:48:13 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:48:13 [INFO] botocore.tokens: Found token in environment variables.
+2026-08-02 17:48:16 [INFO] __main__: Message msg_023 completed: action=notify type=business_update confidence=0.92 evidence=message_0243
+2026-08-02 17:48:16 [INFO] __main__: Message 2/110: processing msg_091
+2026-08-02 17:48:16 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:48:19 [INFO] __main__: Message msg_091 completed: action=mute type=scam confidence=0.85 evidence=message_0238
+2026-08-02 17:48:19 [INFO] __main__: Message 3/110: processing msg_090
+2026-08-02 17:48:19 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:48:21 [INFO] __main__: Message msg_090 completed: action=digest type=personal confidence=0.65 evidence=none
+2026-08-02 17:48:21 [INFO] __main__: Message 4/110: processing msg_048
+2026-08-02 17:48:21 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:48:23 [INFO] __main__: Message msg_048 completed: action=mute type=scam confidence=0.85 evidence=message_0152;message_0151;message_0237
+2026-08-02 17:48:23 [INFO] __main__: Message 5/110: processing msg_040
+2026-08-02 17:48:23 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:48:25 [INFO] __main__: Message msg_040 completed: action=mute type=forward confidence=0.83 evidence=message_0136;message_0135
+2026-08-02 17:48:25 [INFO] __main__: Message 6/110: processing msg_075
+2026-08-02 17:48:25 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:48:28 [INFO] __main__: Message msg_075 completed: action=notify type=urgent confidence=0.92 evidence=message_0206;message_0205
+2026-08-02 17:48:28 [INFO] __main__: Message 7/110: processing msg_005
+2026-08-02 17:48:28 [INFO] media.ocr: Calling Gemini OCR for img_008.jpg with model=gemini-3.1-flash-lite
+2026-08-02 17:48:29 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-08-02 17:48:30 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-08-02 17:48:30 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:48:34 [INFO] __main__: Message msg_005 completed: action=notify type=personal confidence=0.92 evidence=message_0049
+2026-08-02 17:48:34 [INFO] __main__: Message 8/110: processing msg_104
+2026-08-02 17:48:34 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:48:37 [INFO] __main__: Message msg_104 completed: action=notify type=personal confidence=0.75 evidence=none
+2026-08-02 17:48:37 [INFO] __main__: Message 9/110: processing msg_069
+2026-08-02 17:48:37 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:48:39 [INFO] __main__: Message msg_069 completed: action=mute type=greeting confidence=0.85 evidence=message_0194;message_0193;message_0042;message_0178;message_0177
+2026-08-02 17:48:39 [INFO] __main__: Message 10/110: processing msg_107
+2026-08-02 17:48:39 [INFO] __main__: Message msg_107 completed: action=mute type=scam confidence=0.9 evidence=message_0056;message_0369;message_0235
+2026-08-02 17:48:39 [INFO] __main__: Message 11/110: processing msg_070
+2026-08-02 17:48:39 [INFO] __main__: Message msg_070 completed: action=mute type=scam confidence=0.9 evidence=message_0214;message_0173;message_0213;message_0053;message_0045
+2026-08-02 17:48:39 [INFO] __main__: Message 12/110: processing msg_003
+2026-08-02 17:48:39 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:48:43 [INFO] __main__: Message msg_003 completed: action=notify type=business_update confidence=0.92 evidence=message_0031;message_0400
+2026-08-02 17:48:43 [INFO] __main__: Message 13/110: processing msg_099
+2026-08-02 17:48:43 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:48:45 [INFO] __main__: Message msg_099 completed: action=notify type=urgent confidence=0.87 evidence=message_0055;message_0228
+2026-08-02 17:48:45 [INFO] __main__: Message 14/110: processing msg_008
+2026-08-02 17:48:45 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:48:49 [INFO] __main__: Message msg_008 completed: action=digest type=promotion confidence=0.83 evidence=message_0072;message_0071
+2026-08-02 17:48:49 [INFO] __main__: Message 15/110: processing msg_092
+2026-08-02 17:48:49 [INFO] embeddings: Calling Gemini embeddings for single-text request with model=gemini-embedding-001
+2026-08-02 17:48:51 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-08-02 17:48:51 [INFO] embeddings: Calling Gemini embeddings batch size=3 with model=gemini-embedding-001
+2026-08-02 17:48:51 [INFO] rate_limit: Throttling gemini for 5.53s before Gemini embeddings batch (3 texts)
+2026-08-02 17:48:57 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-08-02 17:48:57 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:48:59 [INFO] __main__: Message msg_092 completed: action=notify type=business_update confidence=0.65 evidence=none
+2026-08-02 17:48:59 [INFO] __main__: Message 16/110: processing msg_060
+2026-08-02 17:48:59 [INFO] media.ocr: Calling Gemini OCR for img_012.jpg with model=gemini-3.1-flash-lite
+2026-08-02 17:48:59 [INFO] rate_limit: Throttling gemini for 3.43s before Gemini OCR call
+2026-08-02 17:49:03 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-08-02 17:49:16 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-08-02 17:49:18 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-08-02 17:49:28 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-08-02 17:49:28 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:49:30 [ERROR] llm_decision: Bedrock decision failed for message unknown
+Traceback (most recent call last):
+  File "C:\Users\KUSHAL\Desktop\submission\hackerrank-orchestrate-august26\code\llm_decision.py", line 119, in decide
+    parsed = json.loads(raw_text)
+  File "C:\Users\KUSHAL\AppData\Local\Programs\Python\Python313\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\KUSHAL\AppData\Local\Programs\Python\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KUSHAL\AppData\Local\Programs\Python\Python313\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Unterminated string starting at: line 3 column 189 (char 190)
+2026-08-02 17:49:30 [WARNING] validation: Stage 6 fallback for msg_060 due to invalid LLM output: {}
+2026-08-02 17:49:30 [WARNING] __main__: Message msg_060 used fallback output
+2026-08-02 17:49:30 [INFO] __main__: Message 17/110: processing msg_004
+2026-08-02 17:49:30 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:49:34 [INFO] __main__: Message msg_004 completed: action=notify type=urgent confidence=0.92 evidence=message_0245;message_0064;message_0063;message_0005
+2026-08-02 17:49:34 [INFO] __main__: Message 18/110: processing msg_030
+2026-08-02 17:49:34 [INFO] media.ocr: OCR cache hit for img_008.jpg
+2026-08-02 17:49:34 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:49:37 [INFO] __main__: Message msg_030 completed: action=mute type=forward confidence=0.83 evidence=message_0115;message_0050;message_0224;message_0335;message_0116
+2026-08-02 17:49:37 [INFO] __main__: Message 19/110: processing msg_045
+2026-08-02 17:49:37 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:49:40 [INFO] __main__: Message msg_045 completed: action=notify type=urgent confidence=0.92 evidence=message_0146
+2026-08-02 17:49:40 [INFO] __main__: Message 20/110: processing msg_052
+2026-08-02 17:49:40 [INFO] __main__: Message msg_052 completed: action=mute type=scam confidence=0.9 evidence=message_0208;message_0207;message_0160;message_0159
+2026-08-02 17:49:40 [INFO] __main__: Message 21/110: processing msg_009
+2026-08-02 17:49:40 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:49:44 [INFO] __main__: Message msg_009 completed: action=digest type=personal confidence=0.83 evidence=message_0074
+2026-08-02 17:49:44 [INFO] __main__: Message 22/110: processing msg_071
+2026-08-02 17:49:44 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:49:46 [INFO] __main__: Message msg_071 completed: action=notify type=personal confidence=0.83 evidence=message_0197
+2026-08-02 17:49:46 [INFO] __main__: Message 23/110: processing msg_016
+2026-08-02 17:49:46 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:49:49 [INFO] __main__: Message msg_016 completed: action=mute type=scam confidence=0.85 evidence=message_0087;message_0184
+2026-08-02 17:49:49 [INFO] __main__: Message 24/110: processing msg_065
+2026-08-02 17:49:49 [INFO] media.ocr: Calling Gemini OCR for img_010.jpg with model=gemini-3.1-flash-lite
+2026-08-02 17:49:49 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-08-02 17:49:50 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-08-02 17:49:50 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:49:53 [INFO] __main__: Message msg_065 completed: action=digest type=promotion confidence=0.83 evidence=message_0186;message_0261
+2026-08-02 17:49:53 [INFO] __main__: Message 25/110: processing msg_038
+2026-08-02 17:49:53 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:49:55 [INFO] __main__: Message msg_038 completed: action=mute type=spam confidence=0.83 evidence=message_0131;message_0132
+2026-08-02 17:49:55 [INFO] __main__: Message 26/110: processing msg_086
+2026-08-02 17:49:55 [INFO] media.asr: Calling Groq ASR for vn_009.mp3 with model=whisper-large-v3
+2026-08-02 17:49:56 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-08-02 17:49:56 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:49:58 [INFO] __main__: Message msg_086 completed: action=notify type=urgent confidence=0.92 evidence=message_0222
+2026-08-02 17:49:58 [INFO] __main__: Message 27/110: processing msg_014
+2026-08-02 17:49:58 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:00 [INFO] __main__: Message msg_014 completed: action=mute type=promotion confidence=0.81 evidence=message_0017;message_0018
+2026-08-02 17:50:00 [INFO] __main__: Message 28/110: processing msg_094
+2026-08-02 17:50:00 [INFO] embeddings: Calling Gemini embeddings for single-text request with model=gemini-embedding-001
+2026-08-02 17:50:01 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-08-02 17:50:01 [INFO] embeddings: Calling Gemini embeddings batch size=4 with model=gemini-embedding-001
+2026-08-02 17:50:01 [INFO] rate_limit: Throttling gemini for 5.95s before Gemini embeddings batch (4 texts)
+2026-08-02 17:50:08 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-08-02 17:50:09 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:11 [INFO] __main__: Message msg_094 completed: action=digest type=promotion confidence=0.75 evidence=message_0356
+2026-08-02 17:50:11 [INFO] __main__: Message 29/110: processing msg_029
+2026-08-02 17:50:11 [INFO] media.ocr: OCR cache hit for img_008.jpg
+2026-08-02 17:50:11 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:15 [INFO] __main__: Message msg_029 completed: action=digest type=forward confidence=0.83 evidence=message_0332;message_0113
+2026-08-02 17:50:15 [INFO] __main__: Message 30/110: processing msg_105
+2026-08-02 17:50:15 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:19 [INFO] __main__: Message msg_105 completed: action=mute type=spam confidence=0.83 evidence=message_0233;message_0373
+2026-08-02 17:50:19 [INFO] __main__: Message 31/110: processing msg_002
+2026-08-02 17:50:19 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:21 [INFO] __main__: Message msg_002 completed: action=notify type=urgent confidence=0.92 evidence=message_0169
+2026-08-02 17:50:21 [INFO] __main__: Message 32/110: processing msg_010
+2026-08-02 17:50:21 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:23 [INFO] __main__: Message msg_010 completed: action=digest type=business_update confidence=0.83 evidence=message_0011;message_0242
+2026-08-02 17:50:23 [INFO] __main__: Message 33/110: processing msg_078
+2026-08-02 17:50:23 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:26 [INFO] __main__: Message msg_078 completed: action=mute type=scam confidence=0.85 evidence=message_0212;message_0211
+2026-08-02 17:50:26 [INFO] __main__: Message 34/110: processing msg_013
+2026-08-02 17:50:26 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:28 [INFO] __main__: Message msg_013 completed: action=digest type=promotion confidence=0.78 evidence=none
+2026-08-02 17:50:28 [INFO] __main__: Message 35/110: processing msg_018
+2026-08-02 17:50:28 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:31 [INFO] __main__: Message msg_018 completed: action=mute type=scam confidence=0.85 evidence=message_0092;message_0091
+2026-08-02 17:50:31 [INFO] __main__: Message 36/110: processing msg_044
+2026-08-02 17:50:31 [INFO] __main__: Message msg_044 completed: action=mute type=scam confidence=0.9 evidence=message_0036;message_0144;message_0143
+2026-08-02 17:50:31 [INFO] __main__: Message 37/110: processing msg_032
+2026-08-02 17:50:31 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:34 [INFO] __main__: Message msg_032 completed: action=notify type=personal confidence=0.83 evidence=message_0119
+2026-08-02 17:50:34 [INFO] __main__: Message 38/110: processing msg_106
+2026-08-02 17:50:34 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:37 [INFO] __main__: Message msg_106 completed: action=notify type=urgent confidence=0.87 evidence=message_0234;message_0376
+2026-08-02 17:50:37 [INFO] __main__: Message 39/110: processing msg_006
+2026-08-02 17:50:37 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:39 [INFO] __main__: Message msg_006 completed: action=notify type=urgent confidence=0.89 evidence=message_0130
+2026-08-02 17:50:39 [INFO] __main__: Message 40/110: processing msg_109
+2026-08-02 17:50:39 [INFO] __main__: Message msg_109 completed: action=mute type=scam confidence=0.9 evidence=message_0152;message_0151;message_0237
+2026-08-02 17:50:39 [INFO] __main__: Message 41/110: processing msg_108
+2026-08-02 17:50:39 [INFO] __main__: Message msg_108 completed: action=mute type=scam confidence=0.9 evidence=message_0094;message_0093;message_0236
+2026-08-02 17:50:39 [INFO] __main__: Message 42/110: processing msg_019
+2026-08-02 17:50:39 [INFO] __main__: Message msg_019 completed: action=mute type=scam confidence=0.9 evidence=message_0094;message_0093;message_0236
+2026-08-02 17:50:39 [INFO] __main__: Message 43/110: processing msg_088
+2026-08-02 17:50:39 [INFO] media.asr: Calling Groq ASR for vn_012.mp3 with model=whisper-large-v3
+2026-08-02 17:50:39 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-08-02 17:50:39 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:42 [INFO] __main__: Message msg_088 completed: action=mute type=promotion confidence=0.85 evidence=message_0115;message_0050;message_0224;message_0335;message_0116
+2026-08-02 17:50:42 [INFO] __main__: Message 44/110: processing msg_056
+2026-08-02 17:50:42 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:45 [INFO] __main__: Message msg_056 completed: action=notify type=urgent confidence=0.92 evidence=message_0168
+2026-08-02 17:50:45 [INFO] __main__: Message 45/110: processing msg_027
+2026-08-02 17:50:45 [INFO] media.ocr: Calling Gemini OCR for img_003.jpg with model=gemini-3.1-flash-lite
+2026-08-02 17:50:45 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-08-02 17:50:47 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-08-02 17:50:47 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:49 [INFO] __main__: Message msg_027 completed: action=digest type=promotion confidence=0.78 evidence=message_0007
+2026-08-02 17:50:49 [INFO] __main__: Message 46/110: processing msg_050
+2026-08-02 17:50:49 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:54 [INFO] __main__: Message msg_050 completed: action=notify type=business_update confidence=0.92 evidence=message_0156;message_0155
+2026-08-02 17:50:54 [INFO] __main__: Message 47/110: processing msg_083
+2026-08-02 17:50:54 [INFO] media.asr: Calling Groq ASR for vn_006.mp3 with model=whisper-large-v3
+2026-08-02 17:50:56 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-08-02 17:50:56 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:50:59 [INFO] __main__: Message msg_083 completed: action=notify type=personal confidence=0.83 evidence=message_0219
+2026-08-02 17:50:59 [INFO] __main__: Message 48/110: processing msg_063
+2026-08-02 17:50:59 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:01 [INFO] __main__: Message msg_063 completed: action=mute type=scam confidence=0.85 evidence=message_0182;message_0181
+2026-08-02 17:51:01 [INFO] __main__: Message 49/110: processing msg_033
+2026-08-02 17:51:01 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:04 [INFO] __main__: Message msg_033 completed: action=notify type=personal confidence=0.83 evidence=message_0122
+2026-08-02 17:51:04 [INFO] __main__: Message 50/110: processing msg_061
+2026-08-02 17:51:04 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:08 [INFO] __main__: Message msg_061 completed: action=mute type=forward confidence=0.83 evidence=message_0194;message_0193;message_0042;message_0178;message_0177
+2026-08-02 17:51:08 [INFO] __main__: Message 51/110: processing msg_020
+2026-08-02 17:51:08 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:10 [INFO] __main__: Message msg_020 completed: action=mute type=scam confidence=0.85 evidence=message_0095;message_0096
+2026-08-02 17:51:10 [INFO] __main__: Message 52/110: processing msg_017
+2026-08-02 17:51:10 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:13 [INFO] __main__: Message msg_017 completed: action=mute type=scam confidence=0.85 evidence=message_0090;message_0089
+2026-08-02 17:51:13 [INFO] __main__: Message 53/110: processing msg_058
+2026-08-02 17:51:14 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:16 [INFO] __main__: Message msg_058 completed: action=mute type=spam confidence=0.83 evidence=message_0078;message_0077
+2026-08-02 17:51:16 [INFO] __main__: Message 54/110: processing msg_026
+2026-08-02 17:51:16 [INFO] __main__: Message msg_026 completed: action=mute type=scam confidence=0.9 evidence=message_0032;message_0108;message_0107
+2026-08-02 17:51:16 [INFO] __main__: Message 55/110: processing msg_047
+2026-08-02 17:51:16 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:18 [INFO] __main__: Message msg_047 completed: action=notify type=urgent confidence=0.89 evidence=message_0150
+2026-08-02 17:51:18 [INFO] __main__: Message 56/110: processing msg_046
+2026-08-02 17:51:18 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:21 [INFO] __main__: Message msg_046 completed: action=mute type=scam confidence=0.92 evidence=message_0148;message_0147
+2026-08-02 17:51:21 [INFO] __main__: Message 57/110: processing msg_042
+2026-08-02 17:51:21 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:24 [INFO] __main__: Message msg_042 completed: action=notify type=urgent confidence=0.92 evidence=message_0140
+2026-08-02 17:51:24 [INFO] __main__: Message 58/110: processing msg_079
+2026-08-02 17:51:24 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:26 [INFO] __main__: Message msg_079 completed: action=mute type=scam confidence=0.75 evidence=message_0213;message_0045
+2026-08-02 17:51:26 [INFO] __main__: Message 59/110: processing msg_098
+2026-08-02 17:51:26 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:29 [INFO] __main__: Message msg_098 completed: action=notify type=urgent confidence=0.92 evidence=message_0226;message_0359
+2026-08-02 17:51:29 [INFO] __main__: Message 60/110: processing msg_037
+2026-08-02 17:51:29 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:31 [INFO] __main__: Message msg_037 completed: action=notify type=urgent confidence=0.89 evidence=message_0130
+2026-08-02 17:51:31 [INFO] __main__: Message 61/110: processing msg_007
+2026-08-02 17:51:31 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:33 [INFO] __main__: Message msg_007 completed: action=notify type=event confidence=0.83 evidence=message_0070
+2026-08-02 17:51:33 [INFO] __main__: Message 62/110: processing msg_085
+2026-08-02 17:51:33 [INFO] media.asr: Calling Groq ASR for vn_008.mp3 with model=whisper-large-v3
+2026-08-02 17:51:33 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-08-02 17:51:33 [INFO] __main__: Message msg_085 completed: action=mute type=scam confidence=0.9 evidence=message_0221
+2026-08-02 17:51:33 [INFO] __main__: Message 63/110: processing msg_001
+2026-08-02 17:51:33 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:35 [INFO] __main__: Message msg_001 completed: action=notify type=urgent confidence=0.89 evidence=message_0057
+2026-08-02 17:51:35 [INFO] __main__: Message 64/110: processing msg_021
+2026-08-02 17:51:35 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:38 [INFO] __main__: Message msg_021 completed: action=notify type=urgent confidence=0.89 evidence=message_0130
+2026-08-02 17:51:38 [INFO] __main__: Message 65/110: processing msg_028
+2026-08-02 17:51:38 [INFO] media.ocr: OCR cache hit for img_003.jpg
+2026-08-02 17:51:38 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:41 [INFO] __main__: Message msg_028 completed: action=mute type=promotion confidence=0.81 evidence=message_0034;message_0112;message_0111
+2026-08-02 17:51:41 [INFO] __main__: Message 66/110: processing msg_012
+2026-08-02 17:51:41 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:43 [INFO] __main__: Message msg_012 completed: action=mute type=spam confidence=0.83 evidence=message_0247;message_0080;message_0079
+2026-08-02 17:51:43 [INFO] __main__: Message 67/110: processing msg_064
+2026-08-02 17:51:43 [INFO] media.ocr: Calling Gemini OCR for img_002.jpg with model=gemini-3.1-flash-lite
+2026-08-02 17:51:43 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-08-02 17:51:45 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-08-02 17:51:45 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:48 [INFO] __main__: Message msg_064 completed: action=mute type=scam confidence=0.85 evidence=message_0087;message_0184
+2026-08-02 17:51:48 [INFO] __main__: Message 68/110: processing msg_103
+2026-08-02 17:51:48 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:51 [INFO] __main__: Message msg_103 completed: action=notify type=personal confidence=0.87 evidence=message_0231;message_0382
+2026-08-02 17:51:51 [INFO] __main__: Message 69/110: processing msg_031
+2026-08-02 17:51:51 [INFO] media.ocr: Calling Gemini OCR for img_004.jpg with model=gemini-3.1-flash-lite
+2026-08-02 17:51:51 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-08-02 17:51:53 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-08-02 17:51:53 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:56 [INFO] __main__: Message msg_031 completed: action=notify type=urgent confidence=0.92 evidence=message_0249
+2026-08-02 17:51:56 [INFO] __main__: Message 70/110: processing msg_057
+2026-08-02 17:51:56 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:51:59 [INFO] __main__: Message msg_057 completed: action=notify type=urgent confidence=0.92 evidence=message_0169
+2026-08-02 17:51:59 [INFO] __main__: Message 71/110: processing msg_087
+2026-08-02 17:51:59 [INFO] media.asr: Calling Groq ASR for vn_014.mp3 with model=whisper-large-v3
+2026-08-02 17:52:01 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-08-02 17:52:01 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:04 [INFO] __main__: Message msg_087 completed: action=mute type=promotion confidence=0.85 evidence=message_0204;message_0203;message_0223;message_0358
+2026-08-02 17:52:04 [INFO] __main__: Message 72/110: processing msg_067
+2026-08-02 17:52:04 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:07 [INFO] __main__: Message msg_067 completed: action=notify type=urgent confidence=0.89 evidence=message_0130
+2026-08-02 17:52:07 [INFO] __main__: Message 73/110: processing msg_039
+2026-08-02 17:52:07 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:09 [INFO] __main__: Message msg_039 completed: action=notify type=urgent confidence=0.92 evidence=message_0255;message_0037
+2026-08-02 17:52:09 [INFO] __main__: Message 74/110: processing msg_082
+2026-08-02 17:52:09 [INFO] media.asr: Calling Groq ASR for vn_005.mp3 with model=whisper-large-v3
+2026-08-02 17:52:09 [INFO] rate_limit: Throttling groq for 1.29s before Groq ASR call
+2026-08-02 17:52:11 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-08-02 17:52:11 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:16 [INFO] __main__: Message msg_082 completed: action=notify type=urgent confidence=0.92 evidence=message_0218
+2026-08-02 17:52:16 [INFO] __main__: Message 75/110: processing msg_066
+2026-08-02 17:52:16 [INFO] media.ocr: OCR cache hit for img_010.jpg
+2026-08-02 17:52:16 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:18 [INFO] __main__: Message msg_066 completed: action=mute type=promotion confidence=0.81 evidence=message_0188;message_0187
+2026-08-02 17:52:18 [INFO] __main__: Message 76/110: processing msg_049
+2026-08-02 17:52:18 [INFO] media.ocr: Calling Gemini OCR for img_007.jpg with model=gemini-3.1-flash-lite
+2026-08-02 17:52:18 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-08-02 17:52:22 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-08-02 17:52:22 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:25 [INFO] __main__: Message msg_049 completed: action=notify type=business_update confidence=0.92 evidence=message_0153;message_0291
+2026-08-02 17:52:25 [INFO] __main__: Message 77/110: processing msg_015
+2026-08-02 17:52:25 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:29 [INFO] __main__: Message msg_015 completed: action=mute type=scam confidence=0.75 evidence=message_0085;message_0199
+2026-08-02 17:52:29 [INFO] __main__: Message 78/110: processing msg_051
+2026-08-02 17:52:29 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:32 [INFO] __main__: Message msg_051 completed: action=mute type=promotion confidence=0.81 evidence=message_0104;message_0103;message_0257;message_0158;message_0157
+2026-08-02 17:52:32 [INFO] __main__: Message 79/110: processing msg_097
+2026-08-02 17:52:32 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:34 [INFO] __main__: Message msg_097 completed: action=notify type=personal confidence=0.83 evidence=message_0054
+2026-08-02 17:52:34 [INFO] __main__: Message 80/110: processing msg_089
+2026-08-02 17:52:34 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:38 [INFO] __main__: Message msg_089 completed: action=notify type=personal confidence=0.65 evidence=none
+2026-08-02 17:52:38 [INFO] __main__: Message 81/110: processing msg_053
+2026-08-02 17:52:38 [INFO] media.ocr: Calling Gemini OCR for img_024.jpg with model=gemini-3.1-flash-lite
+2026-08-02 17:52:38 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-08-02 17:52:40 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-08-02 17:52:40 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:44 [INFO] __main__: Message msg_053 completed: action=notify type=event confidence=0.83 evidence=message_0411;message_0161
+2026-08-02 17:52:44 [INFO] __main__: Message 82/110: processing msg_059
+2026-08-02 17:52:44 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:46 [INFO] __main__: Message msg_059 completed: action=mute type=scam confidence=0.75 evidence=message_0214;message_0045
+2026-08-02 17:52:46 [INFO] __main__: Message 83/110: processing msg_024
+2026-08-02 17:52:46 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:49 [INFO] __main__: Message msg_024 completed: action=mute type=promotion confidence=0.81 evidence=message_0104;message_0103;message_0257;message_0158;message_0157
+2026-08-02 17:52:49 [INFO] __main__: Message 84/110: processing msg_072
+2026-08-02 17:52:49 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:51 [INFO] __main__: Message msg_072 completed: action=mute type=scam confidence=0.75 evidence=message_0085;message_0199
+2026-08-02 17:52:51 [INFO] __main__: Message 85/110: processing msg_036
+2026-08-02 17:52:51 [INFO] __main__: Message msg_036 completed: action=mute type=scam confidence=0.9 evidence=message_0128;message_0127;message_0283
+2026-08-02 17:52:51 [INFO] __main__: Message 86/110: processing msg_076
+2026-08-02 17:52:51 [INFO] __main__: Message msg_076 completed: action=mute type=scam confidence=0.9 evidence=message_0208;message_0207;message_0160;message_0159
+2026-08-02 17:52:51 [INFO] __main__: Message 87/110: processing msg_055
+2026-08-02 17:52:51 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:54 [INFO] __main__: Message msg_055 completed: action=notify type=urgent confidence=0.92 evidence=message_0166
+2026-08-02 17:52:54 [INFO] __main__: Message 88/110: processing msg_102
+2026-08-02 17:52:54 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:56 [INFO] __main__: Message msg_102 completed: action=notify type=urgent confidence=0.92 evidence=message_0371;message_0230
+2026-08-02 17:52:56 [INFO] __main__: Message 89/110: processing msg_080
+2026-08-02 17:52:56 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:52:59 [INFO] __main__: Message msg_080 completed: action=notify type=urgent confidence=0.89 evidence=message_0130
+2026-08-02 17:52:59 [INFO] __main__: Message 90/110: processing msg_093
+2026-08-02 17:52:59 [INFO] embeddings: Calling Gemini embeddings for single-text request with model=gemini-embedding-001
+2026-08-02 17:53:00 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-08-02 17:53:00 [INFO] embeddings: Calling Gemini embeddings batch size=4 with model=gemini-embedding-001
+2026-08-02 17:53:00 [INFO] rate_limit: Throttling gemini for 5.48s before Gemini embeddings batch (4 texts)
+2026-08-02 17:53:06 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-08-02 17:53:06 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:08 [INFO] __main__: Message msg_093 completed: action=notify type=event confidence=0.65 evidence=none
+2026-08-02 17:53:08 [INFO] __main__: Message 91/110: processing msg_034
+2026-08-02 17:53:08 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:14 [INFO] __main__: Message msg_034 completed: action=mute type=greeting confidence=0.83 evidence=message_0078;message_0077;message_0172;message_0171;message_0014
+2026-08-02 17:53:14 [INFO] __main__: Message 92/110: processing msg_035
+2026-08-02 17:53:14 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:16 [INFO] __main__: Message msg_035 completed: action=digest type=promotion confidence=0.78 evidence=message_0125;message_0281
+2026-08-02 17:53:16 [INFO] __main__: Message 93/110: processing msg_101
+2026-08-02 17:53:16 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:18 [INFO] __main__: Message msg_101 completed: action=notify type=personal confidence=0.83 evidence=message_0370;message_0229
+2026-08-02 17:53:18 [INFO] __main__: Message 94/110: processing msg_041
+2026-08-02 17:53:18 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:21 [INFO] __main__: Message msg_041 completed: action=digest type=business_update confidence=0.83 evidence=message_0138;message_0137
+2026-08-02 17:53:21 [INFO] __main__: Message 95/110: processing msg_011
+2026-08-02 17:53:21 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:24 [INFO] __main__: Message msg_011 completed: action=mute type=forward confidence=0.83 evidence=message_0078;message_0077;message_0172;message_0171;message_0014
+2026-08-02 17:53:24 [INFO] __main__: Message 96/110: processing msg_110
+2026-08-02 17:53:24 [INFO] __main__: Message msg_110 completed: action=mute type=scam confidence=0.9 evidence=message_0381;message_0238
+2026-08-02 17:53:24 [INFO] __main__: Message 97/110: processing msg_095
+2026-08-02 17:53:24 [INFO] __main__: Message msg_095 completed: action=mute type=scam confidence=0.9 evidence=none
+2026-08-02 17:53:24 [INFO] __main__: Message 98/110: processing msg_074
+2026-08-02 17:53:24 [INFO] media.ocr: Calling Gemini OCR for img_025.jpg with model=gemini-3.1-flash-lite
+2026-08-02 17:53:24 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-08-02 17:53:27 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-08-02 17:53:27 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:29 [INFO] __main__: Message msg_074 completed: action=mute type=scam confidence=0.92 evidence=message_0204;message_0203
+2026-08-02 17:53:29 [INFO] __main__: Message 99/110: processing msg_073
+2026-08-02 17:53:29 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:32 [INFO] __main__: Message msg_073 completed: action=mute type=scam confidence=0.85 evidence=message_0087;message_0184
+2026-08-02 17:53:32 [INFO] __main__: Message 100/110: processing msg_054
+2026-08-02 17:53:32 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:35 [INFO] __main__: Message msg_054 completed: action=mute type=scam confidence=0.85 evidence=message_0164;message_0163
+2026-08-02 17:53:35 [INFO] __main__: Message 101/110: processing msg_068
+2026-08-02 17:53:35 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:38 [INFO] __main__: Message msg_068 completed: action=notify type=event confidence=0.83 evidence=message_0191
+2026-08-02 17:53:38 [INFO] __main__: Message 102/110: processing msg_100
+2026-08-02 17:53:38 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:41 [INFO] __main__: Message msg_100 completed: action=notify type=urgent confidence=0.92 evidence=message_0055;message_0228;message_0362
+2026-08-02 17:53:41 [INFO] __main__: Message 103/110: processing msg_062
+2026-08-02 17:53:41 [INFO] media.ocr: Calling Gemini OCR for img_023.jpg with model=gemini-3.1-flash-lite
+2026-08-02 17:53:41 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-08-02 17:53:44 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-08-02 17:53:44 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:46 [INFO] __main__: Message msg_062 completed: action=notify type=urgent confidence=0.89 evidence=message_0130
+2026-08-02 17:53:46 [INFO] __main__: Message 104/110: processing msg_096
+2026-08-02 17:53:46 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:48 [INFO] __main__: Message msg_096 completed: action=notify type=urgent confidence=0.65 evidence=none
+2026-08-02 17:53:48 [INFO] __main__: Message 105/110: processing msg_043
+2026-08-02 17:53:48 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:50 [INFO] __main__: Message msg_043 completed: action=notify type=urgent confidence=0.89 evidence=message_0130
+2026-08-02 17:53:50 [INFO] __main__: Message 106/110: processing msg_077
+2026-08-02 17:53:50 [INFO] media.ocr: Calling Gemini OCR for img_011.jpg with model=gemini-3.1-flash-lite
+2026-08-02 17:53:50 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-08-02 17:53:52 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-08-02 17:53:52 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:55 [INFO] __main__: Message msg_077 completed: action=notify type=event confidence=0.92 evidence=message_0255;message_0037
+2026-08-02 17:53:55 [INFO] __main__: Message 107/110: processing msg_081
+2026-08-02 17:53:55 [INFO] media.asr: Calling Groq ASR for vn_004.mp3 with model=whisper-large-v3
+2026-08-02 17:53:55 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-08-02 17:53:55 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:53:58 [INFO] __main__: Message msg_081 completed: action=notify type=urgent confidence=0.92 evidence=message_0217
+2026-08-02 17:53:58 [INFO] __main__: Message 108/110: processing msg_025
+2026-08-02 17:53:58 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:54:00 [INFO] __main__: Message msg_025 completed: action=notify type=business_update confidence=0.92 evidence=message_0106;message_0105
+2026-08-02 17:54:00 [INFO] __main__: Message 109/110: processing msg_084
+2026-08-02 17:54:00 [INFO] media.asr: Calling Groq ASR for vn_007.mp3 with model=whisper-large-v3
+2026-08-02 17:54:00 [INFO] rate_limit: Throttling groq for 6.11s before Groq ASR call
+2026-08-02 17:54:07 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-08-02 17:54:07 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:54:09 [INFO] __main__: Message msg_084 completed: action=mute type=promotion confidence=0.81 evidence=message_0220
+2026-08-02 17:54:09 [INFO] __main__: Message 110/110: processing msg_022
+2026-08-02 17:54:09 [INFO] llm_decision: Calling Bedrock decision model for message unknown with model=meta.llama3-70b-instruct-v1:0 region=ap-south-1
+2026-08-02 17:54:14 [INFO] __main__: Message msg_022 completed: action=notify type=urgent confidence=0.75 evidence=none
+2026-08-02 17:54:14 [INFO] __main__: Run finished. Wrote 110 predictions to dataset/output.csv. fallback_rows=1 unexpected_failures=0

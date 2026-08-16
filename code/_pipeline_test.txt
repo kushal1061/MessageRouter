@@ -1,0 +1,4 @@
+msg_048: action=mute type=scam conf=0.92 evidence=message_0152;message_0151;message_0237 elapsed=1.4s
+msg_026: action=mute type=scam conf=0.9 evidence=message_0032;message_0108;message_0107 elapsed=0.0s
+msg_090: action=digest type=personal conf=0.65 evidence=none elapsed=0.0s
+msg_005: action=notify type=event conf=0.85 evidence=message_0332;message_0049 elapsed=19.5s

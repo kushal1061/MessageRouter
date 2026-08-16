@@ -1,0 +1,32 @@
+msg_023: elapsed=1.20s
+{
+  "action": "notify",
+  "message_type": "business_update",
+  "reason": "A verified bank sent a non-promotional update about the user's account.",
+  "confidence": 0.92,
+  "evidence_message_ids": [
+    "message_0243"
+  ]
+}
+
+msg_090: elapsed=14.90s
+{
+  "action": "digest",
+  "message_type": "personal",
+  "reason": "The message is a non-urgent personal inquiry from an unknown sender.",
+  "confidence": 0.8,
+  "evidence_message_ids": []
+}
+
+msg_040: elapsed=36.75s
+{
+  "action": "mute",
+  "message_type": "forward",
+  "reason": "The message is a chain forward with no personal authorship or relevance.",
+  "confidence": 0.92,
+  "evidence_message_ids": [
+    "message_0136",
+    "message_0135"
+  ]
+}
+

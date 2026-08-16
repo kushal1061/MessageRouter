@@ -1,0 +1,8 @@
+boto3>=1.35
+pandas>=2.0
+python-dotenv>=1.0
+google-genai>=0.3
+groq>=0.9
+pydantic>=2.0
+tenacity>=8.2
+tqdm>=4.66

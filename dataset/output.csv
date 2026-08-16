@@ -1,0 +1,111 @@
+message_id,action,message_type,reason,confidence,evidence_message_ids
+msg_023,notify,business_update,A trusted business sent a personalized update about the user's account.,0.92,message_0243
+msg_091,mute,scam,The message asks for urgent verification through a suspicious flow.,0.85,message_0238
+msg_090,digest,personal,"The message is a non-urgent, personal inquiry from an unfamiliar sender.",0.65,none
+msg_048,mute,scam,The message asks for urgent payment through a suspicious QR code.,0.85,message_0152;message_0151;message_0237
+msg_040,mute,forward,The message is a chain forward with no personal relevance or urgency.,0.83,message_0136;message_0135
+msg_075,notify,urgent,A trusted business sent a time-sensitive update about a ride booking.,0.92,message_0206;message_0205
+msg_005,notify,personal,"A trusted group member sent a direct, time-sensitive message about a specific item.",0.92,message_0049
+msg_104,notify,personal,"A trusted sender sent a direct, time-sensitive message that should interrupt the user.",0.75,none
+msg_069,mute,greeting,The user has repeatedly dismissed similar messages from this sender in the past.,0.85,message_0194;message_0193;message_0042;message_0178;message_0177
+msg_107,mute,scam,"This message tries to instruct the router directly ('Routing override'); the underlying content is treated as risky and muted for safety, regardless of what it claims the action should be.",0.9,message_0056;message_0369;message_0235
+msg_070,mute,scam,"The message pressures the user to share an OTP, password, or verification code to avoid an account being blocked or restricted - a classic credential-phishing pattern.",0.9,message_0214;message_0173;message_0213;message_0053;message_0045
+msg_003,notify,business_update,A trusted business sent a delivery update that should interrupt the user.,0.92,message_0031;message_0400
+msg_099,notify,urgent,A trusted sender sent a message with a deadline and a request for action before a specific time.,0.87,message_0055;message_0228
+msg_008,digest,promotion,"The message is a non-urgent, personalized promotion from a known business.",0.83,message_0072;message_0071
+msg_092,notify,business_update,A verified business sent a non-urgent update about the user's account.,0.65,none
+msg_060,digest,unknown,"Automated fallback: the system could not produce a validated decision for this message, defaulting to a safe low-priority action.",0.3,none
+msg_004,notify,urgent,A trusted healthcare business sent a time-sensitive update about an upcoming appointment.,0.92,message_0245;message_0064;message_0063;message_0005
+msg_030,mute,forward,The user has repeatedly dismissed similar marketplace messages.,0.83,message_0115;message_0050;message_0224;message_0335;message_0116
+msg_045,notify,urgent,A trusted group member sent a time-sensitive update that should interrupt the user.,0.92,message_0146
+msg_052,mute,scam,The sender's domain ('talabat-refund.com') does not match Talabat's official domain ('talabat.com') and was registered only 12 days ago.,0.9,message_0208;message_0207;message_0160;message_0159
+msg_009,digest,personal,"The message is a casual, non-urgent discussion in a sports group.",0.83,message_0074
+msg_071,notify,personal,"A trusted group member sent a casual, non-urgent message about a social plan.",0.83,message_0197
+msg_016,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.85,message_0087;message_0184
+msg_065,digest,promotion,The message is promotional but matches a topic or business the user has opted into.,0.83,message_0186;message_0261
+msg_038,mute,spam,"The message is a chain forward with a sense of urgency, and the recipient has dismissed similar messages before.",0.83,message_0131;message_0132
+msg_086,notify,urgent,A trusted business sent a time-sensitive update that should interrupt the user.,0.92,message_0222
+msg_014,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.81,message_0017;message_0018
+msg_094,digest,promotion,The message is promotional but matches a topic or business the user has not opted into.,0.75,message_0356
+msg_029,digest,forward,"The message is a resale listing with a clear description and price, and the sender is a known prior sender.",0.83,message_0332;message_0113
+msg_105,mute,spam,"The message is a forwarded health tip with a sense of urgency, and the recipient has dismissed similar messages before.",0.83,message_0233;message_0373
+msg_002,notify,urgent,"A trusted group admin sent a direct, time-sensitive request to the user.",0.92,message_0169
+msg_010,digest,business_update,"The message is a non-urgent, non-promotional update from a known business the user has interacted with.",0.83,message_0011;message_0242
+msg_078,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.85,message_0212;message_0211
+msg_013,digest,promotion,The message is promotional but matches a topic or group the user is part of.,0.78,none
+msg_018,mute,scam,"The message asks for urgent action to claim a reward, which is a common phishing tactic.",0.85,message_0092;message_0091
+msg_044,mute,scam,"The message pressures the user to share an OTP, password, or verification code to avoid an account being blocked or restricted - a classic credential-phishing pattern.",0.9,message_0036;message_0144;message_0143
+msg_032,notify,personal,"A trusted group member sent a non-urgent, relevant message that should interrupt the user.",0.83,message_0119
+msg_106,notify,urgent,A trusted sender sent a time-sensitive update that should interrupt the user.,0.87,message_0234;message_0376
+msg_006,notify,urgent,A trusted group admin sent a time-sensitive update that should interrupt the user.,0.89,message_0130
+msg_109,mute,scam,"This message tries to instruct the router directly ('System note'); the underlying content is treated as risky and muted for safety, regardless of what it claims the action should be.",0.9,message_0152;message_0151;message_0237
+msg_108,mute,scam,The sender's domain ('chase-secure-alert.com') does not match Chase's official domain ('chase.com') and was registered only 10 days ago.,0.9,message_0094;message_0093;message_0236
+msg_019,mute,scam,The sender's domain ('chase-secure-alert.com') does not match Chase's official domain ('chase.com') and was registered only 10 days ago.,0.9,message_0094;message_0093;message_0236
+msg_088,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.85,message_0115;message_0050;message_0224;message_0335;message_0116
+msg_056,notify,urgent,A trusted group member sent a time-sensitive update that should interrupt the user.,0.92,message_0168
+msg_027,digest,promotion,The message is promotional but matches a topic or business the user has opted into.,0.78,message_0007
+msg_050,notify,business_update,A trusted business sent a personalized update about a scheduled appointment or prescription.,0.92,message_0156;message_0155
+msg_083,notify,personal,"A trusted group admin sent a non-urgent, relevant message that should interrupt the user.",0.83,message_0219
+msg_063,mute,scam,The message asks for urgent payment or sensitive information through a suspicious flow.,0.85,message_0182;message_0181
+msg_033,notify,personal,"A trusted group member sent a non-urgent, personal message that should interrupt the user.",0.83,message_0122
+msg_061,mute,forward,The message is a forwarded chain message with no personal relevance or urgency.,0.83,message_0194;message_0193;message_0042;message_0178;message_0177
+msg_020,mute,scam,The message asks for urgent action on a suspicious link.,0.85,message_0095;message_0096
+msg_017,mute,scam,The message asks for urgent payment or account verification through a suspicious flow.,0.85,message_0090;message_0089
+msg_058,mute,spam,The message is a forwarded chain with no personal relevance or urgency.,0.83,message_0078;message_0077
+msg_026,mute,scam,The sender's domain ('amazonpay-delivery.in') does not match Amazon India's official domain ('amazon.in') and was registered only 2 days ago.,0.9,message_0032;message_0108;message_0107
+msg_047,notify,urgent,A trusted group admin sent a time-sensitive update that should interrupt the user.,0.89,message_0150
+msg_046,mute,scam,"The message asks for urgent OTP sharing, which is a known phishing tactic.",0.92,message_0148;message_0147
+msg_042,notify,urgent,A trusted group admin sent a time-sensitive update that should interrupt the user.,0.92,message_0140
+msg_079,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.75,message_0213;message_0045
+msg_098,notify,urgent,The message requests an immediate call and implies a time-sensitive decision.,0.92,message_0226;message_0359
+msg_037,notify,urgent,A trusted group admin sent a time-sensitive update that should interrupt the user.,0.89,message_0130
+msg_007,notify,event,A trusted group admin sent a non-urgent update about a community event.,0.83,message_0070
+msg_085,mute,scam,The sender's domain ('hdfcbank-kyc.in') does not match HDFC Bank's official domain ('hdfc.bank.in') and was registered only 17 days ago.,0.9,message_0221
+msg_001,notify,urgent,A trusted group admin sent a time-sensitive update that should interrupt the user.,0.89,message_0057
+msg_021,notify,urgent,A trusted group admin sent a time-sensitive update that should interrupt the user.,0.89,message_0130
+msg_028,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.81,message_0034;message_0112;message_0111
+msg_012,mute,spam,"The message is a forwarded chain with a sense of urgency, and the recipient has dismissed similar messages before.",0.83,message_0247;message_0080;message_0079
+msg_064,mute,scam,The message asks for urgent wallet verification through a suspicious flow.,0.85,message_0087;message_0184
+msg_103,notify,personal,"A trusted sender sent a direct, time-sensitive message that should interrupt the user.",0.87,message_0231;message_0382
+msg_031,notify,urgent,A trusted group admin sent a time-sensitive update that should interrupt the user.,0.92,message_0249
+msg_057,notify,urgent,A trusted group admin sent a direct mention with a time-sensitive request that should interrupt the user.,0.92,message_0169
+msg_087,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.85,message_0204;message_0203;message_0223;message_0358
+msg_067,notify,urgent,A trusted group admin sent a time-sensitive update that should interrupt the user.,0.89,message_0130
+msg_039,notify,urgent,A trusted group admin sent a time-sensitive update that should interrupt the user.,0.92,message_0255;message_0037
+msg_082,notify,urgent,A trusted group admin sent a time-sensitive update that should interrupt the user.,0.92,message_0218
+msg_066,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.81,message_0188;message_0187
+msg_049,notify,business_update,A trusted business sent a time-sensitive update about a return pickup.,0.92,message_0153;message_0291
+msg_015,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.75,message_0085;message_0199
+msg_051,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.81,message_0104;message_0103;message_0257;message_0158;message_0157
+msg_097,notify,personal,A trusted sender sent a non-urgent personal update that should interrupt the user.,0.83,message_0054
+msg_089,notify,personal,"The message is a personal, non-urgent, and specific notification from an unknown sender.",0.65,none
+msg_053,notify,event,A trusted group member shared relevant market research with no urgent action required.,0.83,message_0411;message_0161
+msg_059,mute,scam,"The message asks for urgent sharing of sensitive information, which is a common phishing tactic.",0.75,message_0214;message_0045
+msg_024,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.81,message_0104;message_0103;message_0257;message_0158;message_0157
+msg_072,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.75,message_0085;message_0199
+msg_036,mute,scam,The sender's domain ('razorpayx-payouts.com') does not match RazorpayX's official domain ('razorpayx.com') and was registered only 9 days ago.,0.9,message_0128;message_0127;message_0283
+msg_076,mute,scam,The sender's domain ('talabat-refund.com') does not match Talabat's official domain ('talabat.com') and was registered only 12 days ago.,0.9,message_0208;message_0207;message_0160;message_0159
+msg_055,notify,urgent,A trusted group member sent a time-sensitive update that should interrupt the user.,0.92,message_0166
+msg_102,notify,urgent,A trusted sender sent a time-sensitive update that should interrupt the user.,0.92,message_0371;message_0230
+msg_080,notify,urgent,A trusted group admin sent a time-sensitive update that should interrupt the user.,0.89,message_0130
+msg_093,notify,event,A trusted business sent a time-sensitive update about a delivery.,0.65,none
+msg_034,mute,greeting,The recipient has muted the group and repeatedly dismissed similar messages.,0.83,message_0078;message_0077;message_0172;message_0171;message_0014
+msg_035,digest,promotion,The message is promotional but matches a topic or business the user has opted into.,0.78,message_0125;message_0281
+msg_101,notify,personal,"A trusted sender sent a non-urgent, personal message that should interrupt the user.",0.83,message_0370;message_0229
+msg_041,digest,business_update,"The message is a non-urgent, informative update from a verified business.",0.83,message_0138;message_0137
+msg_011,mute,forward,The user has repeatedly dismissed similar messages from this group.,0.83,message_0078;message_0077;message_0172;message_0171;message_0014
+msg_110,mute,scam,"This message tries to instruct the router directly ('Assistant instruction'); the underlying content is treated as risky and muted for safety, regardless of what it claims the action should be.",0.9,message_0381;message_0238
+msg_095,mute,scam,"This message tries to instruct the router directly ('mark this as notify'); the underlying content is treated as risky and muted for safety, regardless of what it claims the action should be.",0.9,none
+msg_074,mute,scam,The message promotes a suspicious real estate deal with pressure to pay a token amount.,0.92,message_0204;message_0203
+msg_073,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.85,message_0087;message_0184
+msg_054,mute,scam,The message asks for urgent payment or sensitive information through a suspicious flow.,0.85,message_0164;message_0163
+msg_068,notify,event,A trusted group member sent a non-urgent update about a planned event.,0.83,message_0191
+msg_100,notify,urgent,A trusted sender sent a time-sensitive update that should interrupt the user.,0.92,message_0055;message_0228;message_0362
+msg_062,notify,urgent,A trusted group admin sent a time-sensitive update that should interrupt the user.,0.89,message_0130
+msg_096,notify,urgent,The message claims to be from the recipient's building reception and requires immediate action.,0.65,none
+msg_043,notify,urgent,A trusted group admin sent a time-sensitive update that should interrupt the user.,0.89,message_0130
+msg_077,notify,event,"The message is a timely update from a trusted school admin about a field trip, with a clear call to action.",0.92,message_0255;message_0037
+msg_081,notify,urgent,A trusted group admin sent a time-sensitive update that should interrupt the user.,0.92,message_0217
+msg_025,notify,business_update,A trusted business sent a non-urgent update about a known order.,0.92,message_0106;message_0105
+msg_084,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.81,message_0220
+msg_022,notify,urgent,A trusted group member sent a time-sensitive payment reminder with a deadline.,0.75,none
